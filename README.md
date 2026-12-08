@@ -2,7 +2,7 @@
 
 [**Acessar o projeto**](https://script.google.com/macros/s/AKfycbw2fpGC2ybfIyyK41gcYxQbesU22ekEKpBbE-niqjXvkzZU9tb9Ob_3zowsBJez74lixA/exec)
 
-Dashboard para acompanhamento e gerenciamento de projetos, com visualização de informações, áreas, status, andamento, orçamentos e gastos.
+Dashboard para acompanhamento e gerenciamento de projetos, alimentado por uma planilha integrada ao Google Sheets, com visualização de informações, áreas, status, andamento, orçamentos e gastos.
 
 ## Tela inicial
 
@@ -18,7 +18,7 @@ Dashboard para acompanhamento e gerenciamento de projetos, com visualização de
 
 <img width="230" height="251" alt="image" src="https://github.com/user-attachments/assets/6cac6798-1617-4fd6-9aaf-521db4d77892" />
 
-## Exemplo Filtro comercial
+## Exemplo de Filtro Comercial
 
 <img width="1882" height="237" alt="image" src="https://github.com/user-attachments/assets/c0a3991c-89ba-466d-ae5a-170b1f100bbb" />
 
