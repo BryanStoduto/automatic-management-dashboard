@@ -39,3 +39,11 @@ Visualização dos projetos que estão em execução e acompanhamento de seu and
 Acompanhamento dos orçamentos e gastos relacionados aos projetos.
 
 <img width="942" height="242" alt="image" src="https://github.com/user-attachments/assets/de6e1bea-6337-431e-949d-3d749beabb10" />
+
+## Tecnologias utilizadas
+
+- Google Apps Script (Backend)
+- JavaScript (Frontend)
+- HTML5
+- CSS3
+- Google Sheets (Fonte de dados)
