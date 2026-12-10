@@ -1,6 +1,8 @@
 # Automatic Management Dashboard
 
 ## [**Acessar o projeto**](https://script.google.com/macros/s/AKfycbw2fpGC2ybfIyyK41gcYxQbesU22ekEKpBbE-niqjXvkzZU9tb9Ob_3zowsBJez74lixA/exec)
+## [**Acessar planilha**](https://docs.google.com/spreadsheets/d/1Vvmhs5MgREPUC3MHmHSD16cYDPlUtQe_fWy_4hqtE2E/edit?usp=sharing)
+
 
 Dashboard para acompanhamento e gerenciamento de projetos, alimentado por uma planilha integrada ao Google Sheets, com visualização de informações, áreas, status, andamento, orçamentos e gastos.
 
