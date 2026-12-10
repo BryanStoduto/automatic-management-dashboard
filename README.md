@@ -2,7 +2,7 @@
 
 ## Acessos
 
-- [**Acessar o projeto**](https://script.google.com/macros/s/AKfycbw2fpGC2ybfIyyK41gcYxQbesU22ekEKpBbE-niqjXvkzZU9tb9Ob_3zowsBJez74lixA/exec)
+- [**Acessar o projeto**](https://script.google.com/macros/s/AKfycbyRDbIj7GO8gM2No2LB_hp5NmEmPWVtd0c02Sk5eoiXhRO3VhvtEdI1kC1HwjpAcwlHZQ/exec)
 - [**Acessar a planilha (Google Sheets)**](https://docs.google.com/spreadsheets/d/1Vvmhs5MgREPUC3MHmHSD16cYDPlUtQe_fWy_4hqtE2E/edit?usp=sharing)
 
 
